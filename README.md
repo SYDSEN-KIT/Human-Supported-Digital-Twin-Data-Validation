@@ -1,10 +1,15 @@
-# Human-Supported Data Validation Component (Prototype)
+# HSDTDV – Human-Supported Digital Twin Data Validation Component (Prototype)
 
-> **Short summary**  
-> This repository contains a research prototype for **human-supported data validation in a digital twin context**.  
-> It represents the validation component of a DT and integrates human expertise (Human Sensor & Knowledge Augmentator) into the validation process.
+<img width="187" height="150" align="left" alt="logo-framed" src="https://github.com/user-attachments/assets/b920ddb0-b775-4236-92f8-97ef440ffca8" />
 
+<br>
+
+>    **Short summary**  
+>    This repository contains a research prototype for **human-supported data validation in a digital twin context**.  
+>    It represents the validation component of a DT and integrates human expertise (Human Sensor & Knowledge Augmentator) into the validation process.
+<br><br>
 ---
+
 
 ## 1. Purpose and context
 
