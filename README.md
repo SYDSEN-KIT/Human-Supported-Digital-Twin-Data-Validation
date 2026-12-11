@@ -241,4 +241,4 @@ One possible flow for a demo or study:
 ## 7. Citations
 
 The prototype is related to the paper "Human-in-the-Loop Data Validation for Digital Twins: A Manufacturing Case Study" by Johannes Deufel and Prof. Sanja Lazarova-Molnar. Please cite it as following if you are referring or extending it in your own work: 
-> J. Deufel and S. Lazarova-Molnar, "Human-in-the-Loop Data Validation for Digital Twins: A Manufacturing Case Study" accepted for presentation at the Winter Simulation Conference (WSC), 2026. ([ResearchGate](https://www.researchgate.net/publication/412843127_Human-in-the-Loop_Data_Validation_for_Digital_Twins_A_Manufacturing_Case_Study))
+> J. Deufel and S. Lazarova-Molnar, "Human-in-the-Loop Data Validation for Digital Twins: A Manufacturing Case Study" presented at the Winter Simulation Conference (WSC), 2026. ([ResearchGate](https://www.researchgate.net/publication/412843127_Human-in-the-Loop_Data_Validation_for_Digital_Twins_A_Manufacturing_Case_Study))
